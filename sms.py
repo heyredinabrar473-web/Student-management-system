@@ -1,7 +1,7 @@
 """Student Management System
 Install: pip install customtkinter
 Run:     python sms.py
-Login:   admin / admin123 (until you change it)
+Login:   admins / admin123 (until you change it)
 """
 import hashlib
 import json
