@@ -131,7 +131,7 @@ def calculate_average(marks):
 
 
 def get_grade(average):
-    for limit, grade in [(90, "A+"), (80, "A"), (70, "B"), (60, "C"), (50, "D")]:
+    for limit, grade in [(90, "A+"), (85,"A"), (80, "A-"), (75, "B+"), (70, "B"), (65,"C+"), (60, "C+"), (50, "D")]:
         if average >= limit:
             return grade
     return "F"
